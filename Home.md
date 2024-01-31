@@ -1,5 +1,11 @@
 SPVM::Eg wiki.
 
+# Class Names
+
+JavaScript interface names are mapped to SPVM hierarchical class names.
+
+For example, `HTMLElement` in JavaScript is `Node::Element::HTML` in SPVM.
+
 # Method Naming Convention
 
 SPVM method naming convesion is lower case + `_` such as `create_element`, but the method naming convesion of JavaScript library and DOM is camel case such as `createElement`.
